@@ -10,7 +10,7 @@ public class LoginPageTest3 {
 	{
 		System.out.println("This is a Demo Login Page Test Test3 T1");
 		System.out.println(Thread.currentThread().getName()+" Thread is running");
-		//Assert.fail();
+		Assert.fail();
 	}
 
 }
