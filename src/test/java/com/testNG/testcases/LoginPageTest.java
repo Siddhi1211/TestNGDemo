@@ -36,5 +36,4 @@ public Object[][] getData(){
 		System.out.println("This is a Demo Login Page Test T4");
 		System.out.println(Thread.currentThread().getName()+" Thread is running");
 	}
-
 }
